@@ -1,5 +1,7 @@
 Welcome to the MeetCLARA wiki!
 
+![CLARA Logo](../static/images/Clara.jpeg)
+
 # CLARA Project Roadmap
 
 ## Key Components
